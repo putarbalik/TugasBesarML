@@ -63,7 +63,7 @@ Portal media online, agregator berita, dan tim moderasi konten menerima ribuan a
 **Passive Aggressive Classifier (`C=0.1`, `loss='hinge'`)** dipilih sebagai model terbaik karena memperoleh **Test Accuracy tertinggi (98,56%)**, **F1-Score tertinggi (98,42%)**, dan **Recall kelas Hoax tertinggi (98,27%)** dengan selisih *Train–Test* hanya **1,26%** (*Goodfit*).
 
 ---
-
+## Struktur File
 ```text
 hoaxguard-ml-app/
 ├── app.py                  # Source code utama aplikasi web Streamlit (UI + Inferensi)

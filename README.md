@@ -64,16 +64,19 @@ Portal media online, agregator berita, dan tim moderasi konten menerima ribuan a
 
 ---
 
-## 📁 Struktur Proyek
-
+```text
 hoaxguard-ml-app/
 ├── app.py                  # Source code utama aplikasi web Streamlit (UI + Inferensi)
 ├── hoaxguard_model.pth     # Bundel model Passive Aggressive + TF-IDF hasil training Colab
 ├── requirements.txt        # Daftar dependensi Python
 └── README.md               # Dokumentasi proyek
+```
 
 ---
 
 ## Cara Menjalankan Secara Lokal
+
+```bash
 pip install -r requirements.txt
 streamlit run app.py
+```
